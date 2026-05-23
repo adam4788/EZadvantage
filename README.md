@@ -1,41 +1,45 @@
 # EZadvantage
 
-EZadvantage is an open-source competitive advantage copilot app for small businesses.
+EZadvantage is an open-source desktop competitive-advantage copilot for small businesses.
+
+This repository starts from the open-source [Natively AI Assistant](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) codebase and will be adapted from a meeting/interview assistant into a practical business advantage assistant.
+
+## Upstream base
+
+- Upstream project: `Natively-AI-assistant/natively-cluely-ai-assistant`
+- Upstream commit imported: `c41e329`
+- Upstream license: AGPL-3.0
+- Upstream README copy: [`docs/UPSTREAM_NATIVELY_README.md`](docs/UPSTREAM_NATIVELY_README.md)
 
 ## Product direction
 
-The app will help owners quickly understand:
+EZadvantage will help small-business owners understand and improve their competitive position through:
 
-- what their business does better than local alternatives,
-- where competitors are winning,
-- what practical actions can improve differentiation,
-- how to turn customer proof, pricing, offers, and operations into a clear advantage.
+- customer-call and meeting context capture,
+- competitor and market notes,
+- local business memory,
+- offer, pricing, and differentiation recommendations,
+- weekly practical action plans.
 
-## Development stack
+The near-term work is to remove interview-specific positioning and reshape the app around small-business competitive advantage workflows.
 
-- Next.js App Router
-- TypeScript
-- React
-- Vitest
-- ESLint
-
-## Getting started
+## Development
 
 ```bash
 npm install
-npm run dev
+npm run app:dev
 ```
 
-Open <http://localhost:3000>.
-
-## Verification
+Useful checks from the inherited Natively codebase:
 
 ```bash
-npm run typecheck
-npm test
 npm run build
+npm run typecheck:electron
+npm test
 ```
 
-## Open-source base
+Some native dependencies may require platform-specific setup because this is an Electron app with audio, SQLite, OCR, and packaging integrations.
 
-This repository is prepared as an open-source app foundation. If EZadvantage should be based on a specific upstream open-source project, add it as an `upstream` remote and document the source, license, and sync strategy here before importing code.
+## License
+
+EZadvantage is distributed under AGPL-3.0 because it is based on the AGPL-3.0 Natively codebase. See [`LICENSE`](LICENSE).
